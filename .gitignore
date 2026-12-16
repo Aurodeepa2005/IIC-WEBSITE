@@ -1,18 +1,25 @@
 # Dependencies
 node_modules/
 
-# Build output
+# Build & TypeScript output
 dist/
 .next/
+*.tsbuildinfo
+coverage/
 
 # Environment secrets
 .env
 .env.*
 !.env.example
 
-# Files not to push
+# Internal project docs (not to push)
 PROJECT_BRIEF.md
 document.txt
+
+# Local raw assets, mockups, and source data (not to push)
+image-originals/
+reference/
+resources/
 
 # Logs
 *.log
@@ -20,6 +27,3 @@ document.txt
 # OS files
 .DS_Store
 Thumbs.db
-
-image-originals/
-reference/

@@ -55,6 +55,29 @@
   }
 }
 
+/* GridSpotlight responsive radial mask radius & forced-colors accessibility */
+.grid-spotlight-lit {
+  --spot-r: calc(var(--spot-radius, 220px) * 0.62);
+}
+
+@media (min-width: 640px) {
+  .grid-spotlight-lit {
+    --spot-r: calc(var(--spot-radius, 220px) * 0.78);
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid-spotlight-lit {
+    --spot-r: var(--spot-radius, 220px);
+  }
+}
+
+@media (forced-colors: active) {
+  .grid-spotlight-layer {
+    display: none !important;
+  }
+}
+
 /* Subtle corner bracket decoration helpers */
 .corner-bracket-tl {
   position: absolute;

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import Container from "@/components/common/Container";
 import SectionHeading from "@/components/common/SectionHeading";
 import SafeImage from "@/components/common/SafeImage";
@@ -7,6 +8,7 @@ import EmptyState from "@/components/common/EmptyState";
 import ErrorState from "@/components/common/ErrorState";
 import Reveal from "@/components/common/Reveal";
 import ArrowIcon from "@/components/common/ArrowIcon";
+import GridSpotlight from "@/components/effects/GridSpotlight";
 import { getProjects, ApiError, Project } from "@/lib/api";
 
 export const metadata: Metadata = {
@@ -251,7 +253,89 @@ export default async function DevComponentsPage() {
           </div>
         </section>
 
-        {/* 6. Live API Probe via src/lib/api.ts */}
+        {/* 6. GridSpotlight Interactive Wireframe Demo */}
+        <section className="space-y-8">
+          <SectionHeading
+            monoLabel="// step u3b • pointer wireframe scanner"
+            title="GRID SPOTLIGHT"
+            subtitle="Move your pointer over the wireframe area below. Lines and intersection nodes illuminate smoothly inside the radial spotlight while cards remain opaque and links stay interactive."
+          />
+
+          <GridSpotlight
+            gridSize={48}
+            radius={220}
+            intensity={0.85}
+            variant="flat"
+            className="border border-line p-8 md:p-14"
+          >
+            <div className="space-y-10">
+              {/* Direct text over grid inside opaque surface strip for guaranteed contrast */}
+              <div className="inline-block bg-background/95 border border-line px-4 py-2">
+                <p className="font-mono text-xs text-muted lowercase">
+                  {"// hover across empty grid space and opaque cards"}
+                </p>
+              </div>
+
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div className="border border-line bg-surface p-6 md:p-8 relative space-y-4">
+                  <div className="corner-bracket-tl" />
+                  <div className="corner-bracket-tr" />
+                  <div className="corner-bracket-bl" />
+                  <div className="corner-bracket-br" />
+
+                  <p className="font-mono text-xs text-muted lowercase">
+                    {"// interactive content test"}
+                  </p>
+                  <h3 className="font-sans font-light uppercase text-xl tracking-wider text-text">
+                    OPAQUE SURFACE CARD
+                  </h3>
+                  <p className="font-sans font-normal text-base text-muted leading-relaxed">
+                    Text inside opaque surface cards stays shielded from grid illumination. Try selecting this text and clicking the navigation link below.
+                  </p>
+                  <div className="pt-2">
+                    <Link
+                      href="/projects"
+                      className="inline-flex items-center gap-2 font-sans font-medium text-sm text-text hover:text-white group transition-colors"
+                    >
+                      <span>Open projects route</span>
+                      <ArrowIcon
+                        direction="right"
+                        className="w-4 h-4 transition-transform group-hover:translate-x-1"
+                      />
+                    </Link>
+                  </div>
+                </div>
+
+                <div className="border border-line bg-surface p-6 md:p-8 relative space-y-4">
+                  <div className="corner-bracket-tl" />
+                  <div className="corner-bracket-tr" />
+                  <div className="corner-bracket-bl" />
+                  <div className="corner-bracket-br" />
+
+                  <p className="font-mono text-xs text-muted lowercase">
+                    {"// motion & accessibility rules"}
+                  </p>
+                  <h3 className="font-sans font-light uppercase text-xl tracking-wider text-text">
+                    PERFORMANCE & REDUCED MOTION
+                  </h3>
+                  <p className="font-sans font-normal text-base text-muted leading-relaxed">
+                    Uses one rAF loop updating CSS variables only. Automatically switches to gentle drift on touch devices, stays static for reduced motion, and pauses off-screen.
+                  </p>
+                  <div className="pt-2 flex flex-wrap gap-3 font-mono text-xs text-muted">
+                    <span className="border border-line bg-background px-2.5 py-1">
+                      gridSize: 48px
+                    </span>
+                    <span className="border border-line bg-background px-2.5 py-1">
+                      radius: 220px
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </GridSpotlight>
+        </section>
+
+        {/* 7. Live API Probe via src/lib/api.ts */}
         <section className="space-y-8">
           <SectionHeading
             monoLabel="// server fetch verification"
