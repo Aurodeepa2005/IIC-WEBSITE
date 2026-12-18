@@ -2,6 +2,7 @@ import React from "react";
 
 interface SkeletonCardProps {
   variant?: "media" | "ledger" | "team";
+  aspectClass?: string;
   showCornerBrackets?: boolean;
   className?: string;
 }
@@ -12,6 +13,7 @@ interface SkeletonCardProps {
  */
 export default function SkeletonCard({
   variant = "media",
+  aspectClass = "aspect-video",
   showCornerBrackets = true,
   className = "",
 }: SkeletonCardProps) {
@@ -31,7 +33,7 @@ export default function SkeletonCard({
 
       <div className="animate-pulse space-y-4">
         {variant === "media" ? (
-          <div className="aspect-video w-full bg-disc border border-line/60" />
+          <div className={`${aspectClass} w-full bg-disc border border-line/60`} />
         ) : null}
 
         {variant === "team" ? (
