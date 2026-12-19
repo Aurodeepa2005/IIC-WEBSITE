@@ -74,7 +74,8 @@
 
 @media (forced-colors: active) {
   .grid-spotlight-layer,
-  .orbital-plate-layer {
+  .orbital-plate-layer,
+  .crew-constellation-layer {
     display: none !important;
   }
 }
@@ -110,13 +111,97 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .orbital-draw {
+  .orbital-draw,
+  .constellation-draw {
     animation: none !important;
     stroke-dashoffset: 0 !important;
   }
   .orbital-fade {
     animation: none !important;
     opacity: 1 !important;
+  }
+  .constellation-twinkle {
+    animation: none !important;
+    opacity: 1 !important;
+  }
+}
+
+/* CrewConstellation one-shot line draw & slow twinkle cycles */
+@keyframes constellationDraw {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes constellationTwinkle {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.55;
+  }
+}
+
+.constellation-draw {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: constellationDraw 2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.constellation-twinkle {
+  animation-name: constellationTwinkle;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+/* Team portraits: desaturated on hover-capable desktops until hover/focus; full colour on touch */
+@media (hover: hover) and (pointer: fine) {
+  .team-photo-desaturate {
+    filter: grayscale(100%);
+    transition: filter 300ms ease, transform 300ms ease;
+  }
+  .group:hover .team-photo-desaturate,
+  .group:focus-within .team-photo-desaturate {
+    filter: grayscale(0%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .team-photo-desaturate {
+    transition: none !important;
+  }
+}
+
+/* Mobile horizontal batch selector: subtle edge fade with scroll snap & clean hidden scrollbar */
+.team-batch-scroll {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.team-batch-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .team-batch-scroll {
+    -webkit-mask-image: linear-gradient(
+      to right,
+      transparent 0%,
+      #000 14px,
+      #000 calc(100% - 14px),
+      transparent 100%
+    );
+    mask-image: linear-gradient(
+      to right,
+      transparent 0%,
+      #000 14px,
+      #000 calc(100% - 14px),
+      transparent 100%
+    );
   }
 }
 
