@@ -10,9 +10,12 @@ export interface GridSpotlightProps {
   radius?: number;
   /** Maximum opacity of the illuminated grid layer (default 0.85). */
   intensity?: number;
+  /** Optional multiplier for the dim base grid layer opacity (default 1). */
+  dimOpacity?: number;
   /** Grid projection style ('flat' only for now). */
   variant?: "flat";
   className?: string;
+  contentClassName?: string;
   as?: "section" | "div";
 }
 
@@ -33,8 +36,10 @@ export default function GridSpotlight({
   gridSize = 48,
   radius = 220,
   intensity = 0.85,
+  dimOpacity = 1,
   variant = "flat",
   className = "",
+  contentClassName = "",
   as: Component = "section",
 }: GridSpotlightProps) {
   const reactId = useId();
@@ -333,6 +338,7 @@ export default function GridSpotlight({
 
   const mid = gridSize / 2;
   const clampedIntensity = Math.min(Math.max(intensity, 0), 1);
+  const clampedDimOpacity = Math.min(Math.max(dimOpacity, 0), 1);
 
   return (
     <Component
@@ -344,6 +350,7 @@ export default function GridSpotlight({
       <div
         aria-hidden="true"
         className="grid-spotlight-layer absolute inset-0 pointer-events-none select-none z-0"
+        style={clampedDimOpacity < 1 ? { opacity: clampedDimOpacity } : undefined}
       >
         <svg className="w-full h-full" xmlns="http://www.w3.org/2000/svg">
           <defs>
@@ -442,7 +449,7 @@ export default function GridSpotlight({
       </div>
 
       {/* Interactive foreground content */}
-      <div className="relative z-10">{children}</div>
+      <div className={`relative z-10 ${contentClassName}`}>{children}</div>
     </Component>
   );
 }

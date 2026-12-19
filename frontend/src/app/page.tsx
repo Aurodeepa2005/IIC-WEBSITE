@@ -1,17 +1,28 @@
 import type { Metadata } from "next";
-import PageShellPlaceholder from "@/components/common/PageShellPlaceholder";
+import HomeHero from "@/components/home/HomeHero";
+import HomeFlagship from "@/components/home/HomeFlagship";
+import HomeWhatWeBuild from "@/components/home/HomeWhatWeBuild";
+import HomeClosing from "@/components/home/HomeClosing";
 
 export const metadata: Metadata = {
-  title: "Home | Idea Innovation Cell",
-  description: "Idea Innovation Cell, VSSUT Burla.",
+  title: {
+    absolute: "Idea Innovation Cell | VSSUT Burla",
+  },
+  description:
+    "MAKE. BREAK. CREATE. — Idea Innovation Cell, VSSUT Burla.",
 };
 
+/**
+ * Home page (/) — fully static with zero API calls.
+ * Stages 1-4: Hero, Flagship (VSLV), What We Build, and Closing CTA.
+ */
 export default function HomePage() {
   return (
-    <PageShellPlaceholder
-      monoLabel="// home"
-      heading="HOME"
-      description="This page is being built."
-    />
+    <>
+      <HomeHero />
+      <HomeFlagship />
+      <HomeWhatWeBuild />
+      <HomeClosing />
+    </>
   );
 }
