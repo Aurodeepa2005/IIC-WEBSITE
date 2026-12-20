@@ -1,38 +1,32 @@
 [
   {
-    "title": "SAMPLE - National Daily Highlights Student Sounding Rocket Milestones",
-    "description": "Front-page coverage spotlighting the launch success of the VSLV student rocket motor testbed. The report commended the team for pioneering grassroots aerospace engineering in Odisha.",
-    "image_path": "/images/_placeholders/wide-clipping.webp",
-    "display_order": 1
+    "title": "VSSUT Shines at ISRO Space Week",
+    "description": "VSSUT’s Space Innovation Centre showcased its VSLV, CanSat, and Picosat innovations at ISRO Space Week in Puri. The team interacted with ISRO scientists and won first prize for the VSLV project.",
+    "image_path": "/images/media_coverage/isroweek.webp",
+    "display_order": 10
   },
   {
-    "title": "SAMPLE - Regional Press Spotlights Low-Cost Agro-Transplanter Inventions",
-    "description": "A feature story detailing how student engineers created an affordable mechanical transplanter for local farmers. Agricultural officials praised the design for enhancing rural self-reliance.",
-    "image_path": "/images/_placeholders/wide-clipping-alt.webp",
-    "display_order": 2
+    "title": "VSSUT Idea Innovation Cell Wins Second Place at Regional Meet 2023",
+    "description": "VSSUT’s Idea Innovation Cell showcased its flagship VSLV, CanSat, and innovative engines at the Innovation Council Regional Meet 2023 in Bhubaneswar. The team secured a notable second place for its standout scientific projects.",
+    "image_path": "/images/media_coverage/regionalmeet.webp",
+    "display_order": 20
   },
   {
-    "title": "SAMPLE - Television Feature on Clean Drinking Water Innovation",
-    "description": "State television broadcasted a prime-time segment demonstrating IIC's solar-powered water purification arrays. Public health officials commended the impact on water safety in riverside villages.",
-    "image_path": "/images/_placeholders/wide-clipping.webp",
-    "display_order": 3
+    "title": "VSSUT Innovations at Make in Odisha 2025",
+    "description": "VSSUT students set up two dedicated stalls at the Make in Odisha Conclave 2025 in Bhubaneswar to display advanced technical projects. The showcase highlighted their commitment to innovation, industrial growth, and technological self-reliance.",
+    "image_path": "/images/media_coverage/makeindia.webp",
+    "display_order": 30
   },
   {
-    "title": "SAMPLE - Tech Magazine Explores Student Intellectual Property Growth",
-    "description": "An in-depth profile examining how university maker labs are accelerating student patent filings across engineering disciplines. The piece praised the cell's structured mentorship culture.",
-    "image_path": "/images/_placeholders/wide-clipping-alt.webp",
-    "display_order": 4
+    "title": "VSSUT Represents Odisha at ITU WTSA 2024",
+    "description": "Dr. Mukesh Mahaling met and wished VSSUT Burla students representing Odisha at the World Telecommunication Standardization Assembly at Bharat Mandapam, New Delhi. He highlighted how such platforms foster telecom innovation toward building a Viksit Odisha and Viksit Bharat.",
+    "image_path": "/images/media_coverage/instapost.webp",
+    "display_order": 40
   },
   {
-    "title": "SAMPLE - Financial Journal Applauds Grassroots Startup Incubation",
-    "description": "National financial coverage highlighting student-founded hardware ventures emerging from the Innovation Cell. Regional venture funds expressed interest in the commercial prototypes.",
-    "image_path": "/images/_placeholders/wide-clipping.webp",
-    "display_order": 5
-  },
-  {
-    "title": "SAMPLE - Editorial on Youth-Led Engineering Solutions for Public Welfare",
-    "description": "An editorial celebrating youth innovations in community healthcare and disaster relief during environmental crises. The column advocated for expanded academic incubator grants.",
-    "image_path": "/images/_placeholders/wide-clipping-alt.webp",
-    "display_order": 6
+    "title": "VSSUT Students Launch VSLV",
+    "description": "Thirty students from VSSUT Burla gathered on the banks of the Mahanadi River to launch their VSLV Mk-3 rocket. The milestone was featured in Dharitri on April 1, 2018.",
+    "image_path": "/images/media_coverage/dharitri.webp",
+    "display_order": 50
   }
 ]

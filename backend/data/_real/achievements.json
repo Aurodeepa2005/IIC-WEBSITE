@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Mann ki Baat",
+    "description": "Got Featured On Hon’ble PM Modiji’s Mann Ki Baat",
+    "image_path": "/images/achievements/mannkibaat.webp"
+  },
+  {
+    "title": "Student Satellite to Monitor Hirakud Dam in Real Time",
+    "description": "Founded at Hirakud Dam’s foothills to train engineers, this 300-acre state-run university offers diverse UG, PG, and PhD programmes and is developing a student satellite for real-time dam data.",
+    "image_path": "/images/achievements/studentsatellite.webp"
+  },
+  {
+    "title": "VSSUT Team Develops CanSat for Hirakud Dam Analysis",
+    "description": "Forty students and faculty from VSSUT’s Space Development Programme are building, launching, testing, and recovering indigenous reusable satellites and a rocket, including a CanSat for Hirakud Dam analysis.",
+    "image_path": "/images/achievements/cansatachievement.webp"
+  },
+  {
+    "title": "Team VSAT – IN-SPACe CanSat India Student Competition 2026",
+    "description": "Team VSAT of the Idea Innovation Cell successfully launched and recovered its CanSat intact at the IN-SPACe CanSat India Student Competition 2026 Grand Finale, showcasing engineering excellence and teamwork.",
+    "image_path": "/images/achievements/inspace.webp"
+  }
+]

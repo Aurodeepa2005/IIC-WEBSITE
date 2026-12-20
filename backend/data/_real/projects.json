@@ -1,0 +1,44 @@
+[
+  {
+    "title": "VSLV",
+    "description": "A student-built indigenous sounding rocket developed as IIC VSSUT’s flagship aerospace project, designed to monitor silt deposition in the Hirakud Dam.",
+    "image_path": "/images/projects/vslv.webp",
+    "display_order": 10
+  },
+  {
+    "title": "Smart Irrigation System",
+    "description": "The project focuses on the use of an IoT based system for making the farming more automated, and thereby aiding the smart usage of water.",
+    "image_path": "/images/projects/smartirrigation.webp",
+    "display_order": 20
+  },
+  {
+    "title": "CANSAT",
+    "description": "IIC’s stellar PDR report for CANSAT earned golden ticket to ISRO’s CANSAT competition . IDEA INNOVATION CELL prestigiously presented our university at ICORT DRDO 2023",
+    "image_path": "/images/projects/cansat.webp",
+    "display_order": 30
+  },
+  {
+    "title": "3D Aerial Mapping",
+    "description": "Use of Remote Controlled Quadcopter(UAV) for photogrammetic data acquisition of a given region to be surveyed, using brushless camera gimbal with motor controlled. The data is processed and rendered in advanced 3D Simulation Software.",
+    "image_path": "/images/projects/3daerialmapping.webp",
+    "display_order": 40
+  },
+  {
+    "title": "KRISHI SEVAK",
+    "description": "The Hand-Operated Rice Transplanter is a lightweight, easy to use and low cost machine. It is pedal operated and powered by hands.",
+    "image_path": "/images/projects/krishisevak.webp",
+    "display_order": 50
+  },
+  {
+    "title": "Automated Emergency Braking System",
+    "description": "AEBS is an innovative safety soltuion for two wheelers using latest technology which can remove or minimize the risk and impact of accidents.",
+    "image_path": "/images/projects/brakingsystem.webp",
+    "display_order": 60
+  },
+  {
+    "title": "Horizontal Static Stand",
+    "description": "The horizontal static test stand is a rebust platform designed for testing model rocket motorsin a horizontal orientation. It typically includes a sturdy frame, adjustable mounts for securing the rocket motor and instrumentation to measure thrust accurately.",
+    "image_path": "/images/projects/staticstand.webp",
+    "display_order": 70
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "title": "Smart Automatic Tap and Indicator",
+    "patent_number": "202231003134A",
+    "status": "filed",
+    "attribution": null,
+    "image_path": null,
+    "display_order": 10
+  },
+  {
+    "title": "Shrimp Farming Automation System",
+    "patent_number": "201631016032",
+    "status": "filed",
+    "attribution": null,
+    "image_path": null,
+    "display_order": 20
+  },
+  {
+    "title": "LPG Cylinder Auto Booking and Monitoring System",
+    "patent_number": "20163100515",
+    "status": "filed",
+    "attribution": null,
+    "image_path": null,
+    "display_order": 30
+  },
+  {
+    "title": "Daylight Optimizer for Buildings",
+    "patent_number": null,
+    "status": "filed",
+    "attribution": "L&T Technology Services",
+    "image_path": null,
+    "display_order": 40
+  },
+  {
+    "title": "A Hybrid Airborne Wind Turbine",
+    "patent_number": "202231061758",
+    "status": "filed",
+    "attribution": null,
+    "image_path": null,
+    "display_order": 50
+  },
+  {
+    "title": "An Assembly for Design Analysis and Alterations for Medium Sized Motor Test Stand",
+    "patent_number": "202231061757",
+    "status": "filed",
+    "attribution": null,
+    "image_path": null,
+    "display_order": 60
+  },
+  {
+    "title": "A Silo Launchpad Assembly for Model Rocketry",
+    "patent_number": "202231061759",
+    "status": "filed",
+    "attribution": null,
+    "image_path": null,
+    "display_order": 70
+  }
+]

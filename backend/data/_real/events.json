@@ -1,0 +1,20 @@
+[
+  {
+    "title": "NAKSH-Aerospace expo 2026",
+    "description": "NAKSH – Aerospace Expo 2026, organized by the Idea Innovation Cell, VSSUT Burla, is a national-level platform showcasing innovations in aerospace, defence, propulsion, unmanned systems, and space technologies. Bringing together student innovators, DRDO, HAL, and industry experts, it bridges academic learning with real-world engineering through project exhibitions, expert evaluations, and technical interactions.",
+    "image_path": "/images/events/nakshexpo.webp",
+    "display_order": 10
+  },
+  {
+    "title": "SPLASH DOWN",
+    "description": "Splash Down is a hands-on water rocket competition where teams apply propulsion, fluid dynamics, and structural design principles through practical experimentation, innovative designs, and safe, controlled launches.",
+    "image_path": "/images/events/splashdown.webp",
+    "display_order": 20
+  },
+  {
+    "title": "National Space Day",
+    "description": "VSSUT and VSSSIC celebrated National Space Day on 23rd August 2025, featuring eminent DRDO and ISRO dignitaries, expert interactions, and student presentations on VSLV, rocketry, and CanSat projects, promoting space innovation.",
+    "image_path": "/images/events/spaceday.webp",
+    "display_order": 30
+  }
+]

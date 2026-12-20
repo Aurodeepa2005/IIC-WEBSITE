@@ -1,38 +1,20 @@
 [
   {
-    "title": "SAMPLE - National Space Innovation Summit",
-    "description": "A two-day national symposium bringing together aerospace scientists and student innovators to discuss satellite miniaturization. Featured keynote addresses and technical panels by former mission directors.",
-    "image_path": "/images/_placeholders/poster-purple.webp",
-    "display_order": 1
+    "title": "NAKSH-Aerospace expo 2026",
+    "description": "NAKSH – Aerospace Expo 2026, organized by the Idea Innovation Cell, VSSUT Burla, is a national-level platform showcasing innovations in aerospace, defence, propulsion, unmanned systems, and space technologies. Bringing together student innovators, DRDO, HAL, and industry experts, it bridges academic learning with real-world engineering through project exhibitions, expert evaluations, and technical interactions.",
+    "image_path": "/images/events/nakshexpo.webp",
+    "display_order": 10
   },
   {
-    "title": "SAMPLE - Annual Hack-A-Cell 48h Hackathon",
-    "description": "An intense 48-hour prototyping hackathon challenging over 300 student engineers to solve pressing civic problems. Winning teams received direct incubation support and seed prototyping grants.",
-    "image_path": "/images/_placeholders/poster-amber.webp",
-    "display_order": 2
+    "title": "SPLASH DOWN",
+    "description": "Splash Down is a hands-on water rocket competition where teams apply propulsion, fluid dynamics, and structural design principles through practical experimentation, innovative designs, and safe, controlled launches.",
+    "image_path": "/images/events/splashdown.webp",
+    "display_order": 20
   },
   {
-    "title": "SAMPLE - IPR and Patent Filing Workshop",
-    "description": "A comprehensive hands-on workshop guiding creators through patent claim writing and prior art discovery. Led by registered patent attorneys to demystify intellectual property protection.",
-    "image_path": "/images/_placeholders/landscape-blue.webp",
-    "display_order": 3
-  },
-  {
-    "title": "SAMPLE - Robotics & Embedded Systems Bootcamp",
-    "description": "An intensive five-day technical bootcamp covering microcontrollers, sensor integration, and robot operating systems. Participants engineered and tested autonomous obstacle-avoidance rovers.",
-    "image_path": "/images/_placeholders/poster-purple.webp",
-    "display_order": 4
-  },
-  {
-    "title": "SAMPLE - Ideation to Incubation Masterclass",
-    "description": "An interactive masterclass for student startup founders covering business model canvases and venture funding mechanics. Regional incubators reviewed early-stage student pitch decks.",
-    "image_path": "/images/_placeholders/poster-amber.webp",
-    "display_order": 5
-  },
-  {
-    "title": "SAMPLE - Community Clean-Tech Exhibition",
-    "description": "An open showcase presenting grassroots sustainability inventions to regional school students and civic leaders. Exhibits demonstrated low-cost solar pumps and eco-friendly composting tech.",
-    "image_path": "/images/_placeholders/card-rose.webp",
-    "display_order": 6
+    "title": "National Space Day",
+    "description": "VSSUT and VSSSIC celebrated National Space Day on 23rd August 2025, featuring eminent DRDO and ISRO dignitaries, expert interactions, and student presentations on VSLV, rocketry, and CanSat projects, promoting space innovation.",
+    "image_path": "/images/events/spaceday.webp",
+    "display_order": 30
   }
 ]

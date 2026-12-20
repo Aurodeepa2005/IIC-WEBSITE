@@ -1,0 +1,32 @@
+[
+  {
+    "title": "VSSUT Shines at ISRO Space Week",
+    "description": "VSSUT’s Space Innovation Centre showcased its VSLV, CanSat, and Picosat innovations at ISRO Space Week in Puri. The team interacted with ISRO scientists and won first prize for the VSLV project.",
+    "image_path": "/images/media_coverage/isroweek.webp",
+    "display_order": 10
+  },
+  {
+    "title": "VSSUT Idea Innovation Cell Wins Second Place at Regional Meet 2023",
+    "description": "VSSUT’s Idea Innovation Cell showcased its flagship VSLV, CanSat, and innovative engines at the Innovation Council Regional Meet 2023 in Bhubaneswar. The team secured a notable second place for its standout scientific projects.",
+    "image_path": "/images/media_coverage/regionalmeet.webp",
+    "display_order": 20
+  },
+  {
+    "title": "VSSUT Innovations at Make in Odisha 2025",
+    "description": "VSSUT students set up two dedicated stalls at the Make in Odisha Conclave 2025 in Bhubaneswar to display advanced technical projects. The showcase highlighted their commitment to innovation, industrial growth, and technological self-reliance.",
+    "image_path": "/images/media_coverage/makeindia.webp",
+    "display_order": 30
+  },
+  {
+    "title": "VSSUT Represents Odisha at ITU WTSA 2024",
+    "description": "Dr. Mukesh Mahaling met and wished VSSUT Burla students representing Odisha at the World Telecommunication Standardization Assembly at Bharat Mandapam, New Delhi. He highlighted how such platforms foster telecom innovation toward building a Viksit Odisha and Viksit Bharat.",
+    "image_path": "/images/media_coverage/instapost.webp",
+    "display_order": 40
+  },
+  {
+    "title": "VSSUT Students Launch VSLV",
+    "description": "Thirty students from VSSUT Burla gathered on the banks of the Mahanadi River to launch their VSLV Mk-3 rocket. The milestone was featured in Dharitri on April 1, 2018.",
+    "image_path": "/images/media_coverage/dharitri.webp",
+    "display_order": 50
+  }
+]
