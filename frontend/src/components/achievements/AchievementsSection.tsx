@@ -2,8 +2,7 @@ import React from "react";
 import { Achievement, ApiError, getAchievements } from "@/lib/api";
 import EmptyState from "@/components/common/EmptyState";
 import ErrorState from "@/components/common/ErrorState";
-import Reveal from "@/components/common/Reveal";
-import AchievementRow from "@/components/achievements/AchievementRow";
+import AchievementsLog from "@/components/achievements/AchievementsLog";
 
 /**
  * Independent async Server Component for Section 1 (Achievements log).
@@ -47,15 +46,5 @@ export default async function AchievementsSection() {
     );
   }
 
-  return (
-    <ol className="divide-y divide-line border-t border-b border-line">
-      {achievements.map((item, index) => (
-        <li key={item.id}>
-          <Reveal delay={(index % 4) * 70}>
-            <AchievementRow achievement={item} index={index} />
-          </Reveal>
-        </li>
-      ))}
-    </ol>
-  );
+  return <AchievementsLog achievements={achievements} />;
 }

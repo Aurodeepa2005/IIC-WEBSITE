@@ -6,7 +6,7 @@ import "./globals.css";
 
 const urbanist = Urbanist({
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600"],
+  weight: ["300", "400", "500", "600", "700"],
   variable: "--font-urbanist",
   display: "swap",
 });

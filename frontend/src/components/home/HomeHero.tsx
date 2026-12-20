@@ -157,15 +157,15 @@ export default function HomeHero() {
 
       {/* Centered hero editorial stack */}
       <div className="relative z-10 max-w-4xl mx-auto px-6 md:px-10 py-12 text-center flex flex-col items-center">
-        <h1 className="home-hero-rise font-sans font-semibold uppercase text-text leading-tight text-3xl sm:text-4xl md:text-5xl tracking-wider">
-          {HERO_CONTENT.clubName}
+        <h1 className="home-hero-rise font-sans font-bold uppercase text-text leading-tight text-3xl sm:text-4xl md:text-5xl tracking-wider">
+          {HERO_CONTENT.headline}
         </h1>
 
         <p
-          className="home-hero-rise font-sans font-light uppercase text-text leading-tight text-2xl sm:text-4xl md:text-[2.75rem] tracking-[0.1em] mt-3"
+          className="home-hero-rise font-sans font-bold uppercase text-text leading-tight text-2xl sm:text-4xl md:text-[2.75rem] tracking-wider mt-3"
           style={{ animationDelay: "90ms" }}
         >
-          {HERO_CONTENT.headline}
+          {HERO_CONTENT.clubName}
         </p>
 
         <p

@@ -41,12 +41,20 @@ export const NAV_LINKS: NavLinkItem[] = [
 ];
 
 /**
- * Placeholder social links for the footer (Facebook, Instagram, LinkedIn, YouTube).
- * Update href values when final club social handles are confirmed.
+ * Official social channels (Facebook, Instagram, LinkedIn, YouTube).
  */
 export const SOCIAL_LINKS: SocialLinkItem[] = [
-  { label: "Facebook", href: "https://facebook.com/iicvssut-placeholder" },
-  { label: "Instagram", href: "https://instagram.com/iicvssut-placeholder" },
-  { label: "LinkedIn", href: "https://linkedin.com/company/iicvssut-placeholder" },
-  { label: "YouTube", href: "https://youtube.com/@iicvssut-placeholder" },
+  { label: "Facebook", href: "https://m.facebook.com/ideaclubvssut/" },
+  {
+    label: "Instagram",
+    href: "https://www.instagram.com/idea_labs_vssut_burla/",
+  },
+  {
+    label: "LinkedIn",
+    href: "https://www.linkedin.com/company/idea-and-innovation-cell/",
+  },
+  {
+    label: "YouTube",
+    href: "https://www.youtube.com/@ideaandinnovationcellvssut2288",
+  },
 ];
