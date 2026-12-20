@@ -63,8 +63,30 @@ export default function AboutPage() {
       </div>
 
       <div className="relative z-10 w-full max-w-[1440px] mx-auto flex flex-col lg:grid lg:grid-cols-12 lg:items-center gap-12 sm:gap-14 md:gap-16 lg:gap-8">
-        {/* LEFT COLUMN (~40% on desktop): Mission Disc + Pure CSS Radial-Gradient Corona */}
-        <div className="lg:col-span-5 relative flex items-center justify-start pt-4 lg:pt-12">
+        {/* RIGHT COLUMN (~60% on desktop, ordered 1st in DOM for strict h1 -> h2 landmark hierarchy) */}
+        <div className="order-2 lg:order-2 lg:col-span-7 relative px-6 sm:px-10 md:px-14 lg:pl-8 xl:pl-14 lg:pr-24 xl:pr-28 pb-6 lg:pb-0">
+          <div className="max-w-[28em] space-y-6">
+            <h1 className="about-fade-rise font-sans font-light uppercase text-text leading-tight text-3xl md:text-5xl tracking-wider">
+              {ABOUT_CONTENT.heading}
+            </h1>
+
+            <div className="space-y-5 pt-1">
+              <p className="font-sans font-normal text-base leading-[1.45] text-text">
+                {ABOUT_CONTENT.paragraph1}
+              </p>
+
+              <p className="font-sans font-normal text-base leading-[1.45] text-text">
+                {ABOUT_CONTENT.paragraph2}
+              </p>
+            </div>
+          </div>
+
+          {/* Bottom-left 3x3 grid of tiny squares below the text block (hidden on phones) */}
+          <DotGrid className="mt-12 lg:mt-16" />
+        </div>
+
+        {/* LEFT COLUMN (~40% on desktop, ordered 1st visually on all viewports via CSS order-1) */}
+        <div className="order-1 lg:order-1 lg:col-span-5 relative flex items-center justify-start pt-4 lg:pt-12">
           <div className="relative w-[320px] h-[320px] sm:w-[420px] sm:h-[420px] lg:w-[490px] lg:h-[490px] xl:w-[540px] xl:h-[540px] -ml-[70px] sm:-ml-[86px] lg:-ml-[104px] xl:-ml-[112px] shrink-0">
             {/* Layer 1: Broad asymmetric atmospheric glow (pure CSS radial-gradient) */}
             <div
@@ -111,28 +133,6 @@ export default function AboutPage() {
               </div>
             </div>
           </div>
-        </div>
-
-        {/* RIGHT COLUMN (~60% on desktop): 'ABOUT US' h1 + two paragraphs around page middle */}
-        <div className="lg:col-span-7 relative px-6 sm:px-10 md:px-14 lg:pl-8 xl:pl-14 lg:pr-24 xl:pr-28 pb-6 lg:pb-0">
-          <div className="max-w-[28em] space-y-6">
-            <h1 className="about-fade-rise font-sans font-light uppercase text-text leading-tight text-3xl md:text-5xl tracking-wider">
-              {ABOUT_CONTENT.heading}
-            </h1>
-
-            <div className="space-y-5 pt-1">
-              <p className="font-sans font-normal text-base leading-[1.45] text-text">
-                {ABOUT_CONTENT.paragraph1}
-              </p>
-
-              <p className="font-sans font-normal text-base leading-[1.45] text-text">
-                {ABOUT_CONTENT.paragraph2}
-              </p>
-            </div>
-          </div>
-
-          {/* Bottom-left 3x3 grid of tiny squares below the text block (hidden on phones) */}
-          <DotGrid className="mt-12 lg:mt-16" />
         </div>
       </div>
     </section>

@@ -18,13 +18,38 @@ const ibmPlexMono = IBM_Plex_Mono({
   display: "swap",
 });
 
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
+
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: {
     default: "Idea Innovation Cell | VSSUT Burla",
     template: "%s | Idea Innovation Cell",
   },
   description:
     "MAKE. BREAK. CREATE. — Student rocketry and innovation club at Veer Surendra Sai University of Technology (VSSUT), Burla, Odisha.",
+  openGraph: {
+    type: "website",
+    siteName: "Idea Innovation Cell",
+    title: "Idea Innovation Cell | VSSUT Burla",
+    description:
+      "MAKE. BREAK. CREATE. — Student rocketry and innovation club at Veer Surendra Sai University of Technology (VSSUT), Burla, Odisha.",
+    images: [
+      {
+        url: "/images/brand/og-image.png",
+        width: 640,
+        height: 640,
+        alt: "Idea Innovation Cell, VSSUT Burla",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary",
+    title: "Idea Innovation Cell | VSSUT Burla",
+    description:
+      "MAKE. BREAK. CREATE. — Student rocketry and innovation club at VSSUT, Burla, Odisha.",
+    images: ["/images/brand/og-image.png"],
+  },
 };
 
 /**
